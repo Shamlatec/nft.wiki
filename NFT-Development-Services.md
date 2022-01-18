@@ -1,5 +1,5 @@
 
-**NON FUNGIBLE TOKENS**
+# **NON FUNGIBLE TOKENS**
 
 NFTs are a new trend in the marketplace that enables the digitalization of masterpieces and various collections into exceptional, transparent resources that can be easily exchanged on the blockchain. Non-Fungible tokens have entered the crypto market and have gained significant amounts of capital in no time. The new and most popular fungus-free token is the cryptographic token, which is a unique and irreplaceable token. 
 
