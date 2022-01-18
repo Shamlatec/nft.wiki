@@ -13,20 +13,13 @@ We provide end-to-end development services and solutions We satisfy our customer
 
 Our NFT Development Company offers:
 
-NFT for Gaming
-
-NFT Lending Platform
-
-NFT for Sports
-
-NFT for Art Tokenization
-
-NFT for Music
-
-NFT for Real Estate
-
-NFT for Domains
-
-NFT for Videos
+* NFT for Gaming
+* NFT Lending Platform
+* NFT for Sports
+* NFT for Art Tokenization
+* NFT for Music
+* NFT for Real Estate
+* NFT for Domains
+* NFT for Videos
 
 for more details : https://shamlatech.com/nft-development-services/
