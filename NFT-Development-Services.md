@@ -5,7 +5,7 @@ NFTs are a new trend in the marketplace that enables the digitalization of maste
 
 The NFT token is indistinguishable but can be used to represent objects in the real or digital world with its own characteristics and its proprietary status while maintaining all of these within representation through Smart Agreement on the blockchain. As people start to adapt to the world of crypto-currencies, Shamla Technology offers unique solutions to maintain the reliability and rarity of your assets.
 
-** Want to get NFT development services?**
+### **Want to get NFT development services?**
 
 Shamla Tech is the most suitable NFT Development Company to meet your needs!  Shamla Tech, a leading NFT development company, helps you create NFTs for works of art, digital collections, games, games, music, movies, content subscriptions, and more.  When you use a non-fungible token, we provide a consistent basis for running new applications and transactions on NFT development platforms.  It offers unprecedented benefits to small and large businesses. 
 
